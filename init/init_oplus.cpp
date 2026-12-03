@@ -26,36 +26,36 @@ void vendor_process_bootenv() {
     switch (prjname) {
         // lunaa
         case 21603: // CN
-            InitPropertySet("ro.product.product.model", "RMX3361");
+            InitPropertySet("ro.boot.hardware.revision", "CN");
             break;
         case 21675: // IN
-            InitPropertySet("ro.product.product.model", "RMX3360");
+            InitPropertySet("ro.boot.hardware.revision", "IN");
             break;
         case 21676: // EU
-            InitPropertySet("ro.product.product.model", "RMX3363");
+            InitPropertySet("ro.boot.hardware.revision", "EU");
             break;
         // martini
         case 20820: // CN
-            InitPropertySet("ro.product.product.model", "MT2110");
+            InitPropertySet("ro.boot.hardware.revision", "CN");
             break;
         case 20821: // IN
-            InitPropertySet("ro.product.product.model", "MT2111");
+            InitPropertySet("ro.boot.hardware.revision", "IN");
             break;
         // wly
         case 20846: // CN
-            InitPropertySet("ro.product.product.model", "NE2210");
+            InitPropertySet("ro.boot.hardware.revision", "CN");
             break;
         case 20847: // EU
-            InitPropertySet("ro.product.product.model", "NE2213");
+            InitPropertySet("ro.boot.hardware.revision", "EU");
             break;
         case 20848: // IN
-            InitPropertySet("ro.product.product.model", "NE2211");
+            InitPropertySet("ro.boot.hardware.revision", "IN");
             break;
         case 20849: // US
-            InitPropertySet("ro.product.product.model", "NE2215");
+            InitPropertySet("ro.boot.hardware.revision", "US");
             break;
         case 0x2084A: // TMO
-            InitPropertySet("ro.product.product.model", "NE2217");
+            InitPropertySet("ro.boot.hardware.revision", "TMO");
             break;
         default:
             LOG(ERROR) << "Unexpected project name: " << prjname;
