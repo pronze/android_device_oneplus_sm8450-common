@@ -191,7 +191,8 @@ PRODUCT_PACKAGES += \
     fstab.default.vendor_ramdisk \
     init.class_main.sh \
     init.kernel.post_boot.sh \
-    init.kernel.post_boot-kalama.sh \
+    init.kernel.post_boot-cape.sh \
+    init.kernel.post_boot-taro.sh \
     init.oplus.rc \
     init.qcom.early_boot.sh \
     init.qcom.rc \
