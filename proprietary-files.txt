@@ -1365,8 +1365,10 @@ vendor/lib64/libvideoutils.so
 
 # VPP
 vendor/bin/vppservice
+vendor/bin/hw/qconfigservice
 vendor/etc/configstore/vpp.configstore.xml
 vendor/etc/init/vppservice.rc
+vendor/etc/init/qconfig.rc
 vendor/etc/qconfigpresets.json
 vendor/etc/vintf/manifest/vendor.qti.hardware.qconfig@1.0-service.xml
 vendor/etc/vintf/manifest/vendor.qti.hardware.vpp@2.0-service.xml
