@@ -106,20 +106,6 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('libbase_shim.so'),
     'odm/etc/init/init.network.rc': blob_fixup()
         .regex_replace(r'/\* (Huo\.Chen@SYSTEM\.RF, 2024/09/06, Add for ICC) \*/', r'# \1'),
-    (
-        'odm/lib64/c2.dolby.client.so',
-        'vendor/lib64/libqcodec2_core.so'
-    ): blob_fixup()
-        .add_needed('libcodec2_shim.so'),
-    (
-        'odm/lib64/c2.dolby.hevc.dec.so',
-        'odm/lib64/c2.dolby.hevc.sec.dec.so',
-    ): blob_fixup()
-        .add_needed('libcodec2_shim.so')
-        .call(blob_fixup_graphic_buffer_size)
-        .replace_needed('libstagefright_foundation.so', 'libstagefright_foundation-v33.so'),
-    'odm/lib64/libdolbydecoderprocessor.so': blob_fixup()
-        .replace_needed('libstagefright_foundation.so', 'libstagefright_foundation-v33.so'),
     'product/etc/sysconfig/com.android.hotwordenrollment.common.util.xml': blob_fixup()
         .regex_replace('/my_product', '/product'),
     'system/framework/WfdCommon.jar': blob_fixup()
