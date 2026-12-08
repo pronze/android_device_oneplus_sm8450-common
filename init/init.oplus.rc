@@ -3,7 +3,6 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-import /odm/etc/init/hw/init.explorer.rc
 import /odm/etc/init/hw/init.oplus.display.rc
 
 on fs
