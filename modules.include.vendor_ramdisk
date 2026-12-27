@@ -22,7 +22,6 @@ gh_msgq.ko
 gh_rm_drv.ko
 gpr_dlkm.ko
 gpi.ko
-haptic_feedback.ko
 hdcp.ko
 heap_mem_ext_v01.ko
 horae_shell_temp.ko
@@ -44,7 +43,6 @@ msm_dma_iommu_mapping.ko
 msm_ext_display.ko
 msm-mmrm.ko
 oem_qmi_client.ko
-olc.ko
 oplusboot.ko
 oplus_bsp_fw_update.ko
 oplus_bsp_sensor_feedback.ko

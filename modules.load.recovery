@@ -5,7 +5,6 @@ snd_event_dlkm.ko
 q6_notifier_dlkm.ko
 q6_pdr_dlkm.ko
 adsp_sleepmon.ko
-aw8697.ko
 bam_dma.ko
 bcl_soc.ko
 boot_stats.ko
@@ -23,10 +22,8 @@ frpc-adsprpc.ko
 glink_pkt.ko
 glink_probe.ko
 gpucc-waipio.ko
-haptic.ko
 hvc_gunyah.ko
 i3c-master-msm-geni.ko
-last_boot_reason.ko
 leds-qti-flash.ko
 leds-qti-tri-led.ko
 llcc_perfmon.ko
@@ -70,9 +67,7 @@ oplus_chg_v2.ko
 oplus_gpio.ko
 oplus_mm_kevent.ko
 oplus_mm_kevent_fb.ko
-oplus_nfc.ko
 oplus_sensor.ko
-oplus_theia.ko
 pmic_glink.ko
 altmode-glink.ko
 ucsi_glink.ko

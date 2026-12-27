@@ -4,7 +4,6 @@ audio_pkt_dlkm.ko
 audio_extend_dlkm.ko
 audpkt_ion_dlkm.ko
 audio_prm_dlkm.ko
-aw8697.ko
 bam_dma.ko
 bcl_soc.ko
 boot_stats.ko
@@ -31,17 +30,14 @@ gplaf_vendor.ko
 glink_pkt.ko
 glink_probe.ko
 gpucc-waipio.ko
-haptic.ko
 hdmi_dlkm.ko
 horae_shell_temp.ko
-hung_task_enh.ko
 hvc_gunyah.ko
 icnss2.ko
 i3c-master-msm-geni.ko
 ipa_clientsm.ko
 ipanetm.ko
 keyevent_handler.ko
-last_boot_reason.ko
 leds_aw210xx.ko
 leds-qti-flash.ko
 leds-qti-tri-led.ko
@@ -107,9 +103,7 @@ oplus_fp_common.ko
 oplus_gpio.ko
 oplus_mm_kevent.ko
 oplus_mm_kevent_fb.ko
-oplus_nfc.ko
 oplus_sensor.ko
-oplus_theia.ko
 pci-edma.ko
 plh_scmi.ko
 plh_vendor.ko
