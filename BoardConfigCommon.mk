@@ -116,9 +116,7 @@ TARGET_KERNEL_EXT_MODULES := \
     qcom/opensource/display-drivers/msm \
     qcom/opensource/eva-kernel \
     qcom/opensource/video-driver \
-    qcom/opensource/wlan/qcacld-3.0/.qca6490 \
-    nxp/opensource/driver \
-    oplus/kernel/explorer
+    qcom/opensource/wlan/qcacld-3.0/.qca6490
 
 # Platform
 BOARD_USES_QCOM_HARDWARE := true

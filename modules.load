@@ -25,7 +25,6 @@ debugcc-waipio.ko
 dump_reason.ko
 dwc3-msm.ko
 ehset.ko
-explorer.ko
 gf_qcom.ko
 gplaf_scmi.ko
 gplaf_vendor.ko
@@ -83,6 +82,7 @@ msm_sysstats.ko
 msm_video.ko
 nb7vpq904m.ko
 nvmem_qfprom.ko
+nfc_i2c.ko
 tfa98xx-v6_dlkm.ko
 oplus_bsp_ir_core.ko
 oplus_bsp_ist_down.ko
@@ -108,7 +108,6 @@ oplus_gpio.ko
 oplus_mm_kevent.ko
 oplus_mm_kevent_fb.ko
 oplus_nfc.ko
-nxp-nci.ko
 oplus_sensor.ko
 oplus_theia.ko
 pci-edma.ko
